@@ -12,7 +12,7 @@ package com.practice.strings;
  * Remember : "Clean, then squeeze from both ends"
  * Time     : O(n)   Space: O(n) (cleaned copy of the string)
  */
-public class PalindromeIgnoreCaseSpaces {
+public class Q02_PalindromeIgnoreCaseSpaces {
 
     public static boolean isPalindrome(String str) {
         if (str == null) {

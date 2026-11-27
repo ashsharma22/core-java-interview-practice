@@ -5,7 +5,7 @@ package com.practice.strings;
  * Example : "Selenium" -> "muineleS"
  * Edge cases: null returns null, empty string returns empty string.
  */
-public class ReverseString {
+public class Q01_ReverseString {
 
     // Approach 1: loop from the last character to the first and join each one to a new String.
     // Time O(n^2): String is immutable, so every '+' creates a new String object.
