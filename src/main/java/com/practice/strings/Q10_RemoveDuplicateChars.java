@@ -13,7 +13,7 @@ import java.util.Map;
  * Remember : "Map remembers, keys are unique – print the keys"
  * Time     : O(n)   Space: O(n)
  */
-public class Q010_RemoveDuplicateChars {
+public class Q10_RemoveDuplicateChars {
 
     // 🅰️ Approach A – keySet()
     public static void removeDupKeySet(String input) {

@@ -11,7 +11,7 @@ package com.practice.strings;
  * Remember : "Check digit, minus zero, add to hero"  |  Streams: "C-K-M-S"
  * Time     : O(n)   Space: A) O(n) for toCharArray copy, B) O(1)
  */
-public class Q012_SumOfDigitsInString {
+public class Q12_SumOfDigitsInString {
 
     // 🅰️ Enhanced for loop
     public static int sumOfDigits(String input) {

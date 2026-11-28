@@ -10,7 +10,7 @@ package com.practice.strings;
  * Remember : "Skip the space, keep the rest"
  * Time     : O(n)   Space: O(n)
  */
-public class Q011_RemoveWhitespace {
+public class Q11_RemoveWhitespace {
 
     public static String removeWhitespace(String input) {
         if (input == null || input.isEmpty()) {

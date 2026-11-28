@@ -10,7 +10,7 @@ package com.practice.numbers;
  * Remember : "Pick (%), Push (*10 +), Pop (/)"
  * Time     : O(d)   Space: O(1)   (d = number of digits)
  */
-public class Q001_ReverseNumber {
+public class Q01_ReverseNumber {
 
     public static long reverseNumber(int num) {
         long rev = 0;                      // long, so a big reversed int doesn't overflow
